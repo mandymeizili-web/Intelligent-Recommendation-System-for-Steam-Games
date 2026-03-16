@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Steam Data Analysis Report - Recommended New Star Games with Achievements after 2015</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft Yahei", sans-serif;
+      background: #f5f7fb;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 35, 95, 0.12);
+      border-radius: 16px;
+      padding: 32px 40px 40px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 26px;
+      color: #1f2d3d;
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: #edf2ff;
+      color: #4458d4;
+      margin-right: 6px;
+    }
+    .meta {
+      margin-bottom: 16px;
+      color: #6b7280;
+
+      font-size: 13px;
+    }
+    .narrative {
+      background: #f9fafb;
+      border-left: 4px solid #4f46e5;
+      padding: 16px 18px;
+      border-radius: 8px;
+      line-height: 1.6;
+      color: #374151;
+      margin: 16px 0 28px;
+      font-size: 14px;
+    }
+    h2 {
+      font-size: 20px;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      color: #111827;
+    }
+    table.result-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      background: #ffffff;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    table.result-table thead {
+      background: #f3f4ff;
+    }
+    table.result-table th, table.result-table td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    table.result-table th {
+      font-weight: 600;
+      color: #374151;
+    }
+    table.result-table tr:nth-child(even) td {
+      background: #fafafa;
+    }
+    .game-list {
+      margin-bottom: 16px;
+    }
+    .game-item {
+      font-size: 14px;
+      margin: 2px 0;
+    }
+    .game-item .rank {
+      font-weight: 600;
+      color: #4f46e5;
+      margin-right: 4px;
+    }
+    .game-item .name {
+      font-weight: 500;
+      color: #111827;
+    }
+    .game-item .meta {
+      color: #6b7280;
+    }
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="meta">
+      <span class="tag">module：player_recommend</span>
+      <span class="tag">scene：new_game</span>
+      <span>Template Description：Recommended New Star Games with Achievements after 2015</span>
+    </div>
+    <h1>Steam Data Analysis Report - Recommended New Star Games with Achievements after 2015</h1>
+
+    <div class="narrative">
+      <p><div class='game-list'><br>
+<div class='game-item'><span class='rank'>1.</span> <span class='name'>PLAYERUNKNOWN'S BATTLEGROUNDS</span> <span class='meta'>（AppID: 578080，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>2.</span> <span class='name'>Grand Theft Auto V</span> <span class='meta'>（AppID: 271590，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>3.</span> <span class='name'>Unturned</span> <span class='meta'>（AppID: 304930，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>4.</span> <span class='name'>Rocket League®</span> <span class='meta'>（AppID: 252950，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>5.</span> <span class='name'>Rust</span> <span class='meta'>（AppID: 252490，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>6.</span> <span class='name'>The Witcher® 3: Wild Hunt</span> <span class='meta'>（AppID: 292030，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>7.</span> <span class='name'>Paladins®</span> <span class='meta'>（AppID: 444090，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>8.</span> <span class='name'>ARK: Survival Evolved</span> <span class='meta'>（AppID: 346110，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>9.</span> <span class='name'>Dead by Daylight</span> <span class='meta'>（AppID: 381210，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+<div class='game-item'><span class='rank'>10.</span> <span class='name'>Life is Strange - Episode 1</span> <span class='meta'>（AppID: 319630，Price unknown，Positive review rate：Positive_rate unknown.）</span></div><br>
+</div><br>
+<br>
+For players seeking 2015+ new releases with achievement systems, we’ve selected 10 titles (≥10 achievements, more positive than negative ratings). The latest release is *Paladins®* (appid: 444090), launched on 2018-05-08 by Evil Mojo Games, featuring 58 engaging achievements. The game with the most achievements is *Dead by Daylight* (128 achievements). These 10 titles come from 10 different developers, offering diverse modern gameplay styles—from role-playing to strategy—catering to various player preferences.</p>
+    </div>
+
+    <h2>data details</h2>
+    <table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: center;">
+      <th>appid</th>
+      <th>name</th>
+      <th>release_date</th>
+      <th>developer</th>
+      <th>achievements</th>
+      <th>positive_ratings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>578080</td>
+      <td>PLAYERUNKNOWN'S BATTLEGROUNDS</td>
+      <td>2017-12-21</td>
+      <td>PUBG Corporation</td>
+      <td>37</td>
+      <td>496184</td>
+    </tr>
+    <tr>
+      <td>271590</td>
+      <td>Grand Theft Auto V</td>
+      <td>2015-04-13</td>
+      <td>Rockstar North</td>
+      <td>77</td>
+      <td>329061</td>
+    </tr>
+    <tr>
+      <td>304930</td>
+      <td>Unturned</td>
+      <td>2017-07-07</td>
+      <td>Smartly Dressed Games</td>
+      <td>46</td>
+      <td>292574</td>
+    </tr>
+    <tr>
+      <td>252950</td>
+      <td>Rocket League®</td>
+      <td>2015-07-07</td>
+      <td>Psyonix, Inc.</td>
+      <td>88</td>
+      <td>242561</td>
+    </tr>
+    <tr>
+      <td>252490</td>
+      <td>Rust</td>
+      <td>2018-02-08</td>
+      <td>Facepunch Studios</td>
+      <td>48</td>
+      <td>220370</td>
+    </tr>
+    <tr>
+      <td>292030</td>
+      <td>The Witcher® 3: Wild Hunt</td>
+      <td>2015-05-18</td>
+      <td>CD PROJEKT RED</td>
+      <td>78</td>
+      <td>202930</td>
+    </tr>
+    <tr>
+      <td>444090</td>
+      <td>Paladins®</td>
+      <td>2018-05-08</td>
+      <td>Evil Mojo Games</td>
+      <td>58</td>
+      <td>169580</td>
+    </tr>
+    <tr>
+      <td>346110</td>
+      <td>ARK: Survival Evolved</td>
+      <td>2017-08-27</td>
+      <td>Studio Wildcard;Instinct Games;Efecto Studios;Virtual Basement LLC</td>
+      <td>32</td>
+      <td>145035</td>
+    </tr>
+    <tr>
+      <td>381210</td>
+      <td>Dead by Daylight</td>
+      <td>2016-06-14</td>
+      <td>Behaviour Digital Inc.</td>
+      <td>128</td>
+      <td>140721</td>
+    </tr>
+    <tr>
+      <td>319630</td>
+      <td>Life is Strange - Episode 1</td>
+      <td>2015-01-29</td>
+      <td>DONTNOD Entertainment;Feral Interactive (Mac);Feral Interactive (Linux)</td>
+      <td>60</td>
+      <td>118634</td>
+    </tr>
+  </tbody>
+</table>
+
+    <div class="footer">
+      This report is automatically generated by Python.
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Steam Data Analysis Report - Recommend high rated games by game type (Action/RPG/Adventure)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft Yahei", sans-serif;
+      background: #f5f7fb;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 35, 95, 0.12);
+      border-radius: 16px;
+      padding: 32px 40px 40px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 26px;
+      color: #1f2d3d;
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: #edf2ff;
+      color: #4458d4;
+      margin-right: 6px;
+    }
+    .meta {
+      margin-bottom: 16px;
+      color: #6b7280;
+
+      font-size: 13px;
+    }
+    .narrative {
+      background: #f9fafb;
+      border-left: 4px solid #4f46e5;
+      padding: 16px 18px;
+      border-radius: 8px;
+      line-height: 1.6;
+      color: #374151;
+      margin: 16px 0 28px;
+      font-size: 14px;
+    }
+    h2 {
+      font-size: 20px;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      color: #111827;
+    }
+    table.result-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      background: #ffffff;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    table.result-table thead {
+      background: #f3f4ff;
+    }
+    table.result-table th, table.result-table td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    table.result-table th {
+      font-weight: 600;
+      color: #374151;
+    }
+    table.result-table tr:nth-child(even) td {
+      background: #fafafa;
+    }
+    .game-list {
+      margin-bottom: 16px;
+    }
+    .game-item {
+      font-size: 14px;
+      margin: 2px 0;
+    }
+    .game-item .rank {
+      font-weight: 600;
+      color: #4f46e5;
+      margin-right: 4px;
+    }
+    .game-item .name {
+      font-weight: 500;
+      color: #111827;
+    }
+    .game-item .meta {
+      color: #6b7280;
+    }
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="meta">
+      <span class="tag">module：player_recommend</span>
+      <span class="tag">scene：genre_type</span>
+      <span>Template Description：Recommend high rated games by game type (Action/RPG/Adventure)</span>
+    </div>
+    <h1>Steam Data Analysis Report - Recommend high rated games by game type (Action/RPG/Adventure)</h1>
+
+    <div class="narrative">
+      <p><div class='game-list'><br>
+<div class='game-item'><span class='rank'>1.</span> <span class='name'>Champions of Breakfast</span> <span class='meta'>（AppID: 454380，$2.09，Positive review rate：100.00%）</span></div><br>
+<div class='game-item'><span class='rank'>2.</span> <span class='name'>Lucah: Born of a Dream</span> <span class='meta'>（AppID: 896460，$15.49，Positive review rate：99.38%）</span></div><br>
+<div class='game-item'><span class='rank'>3.</span> <span class='name'>東方紺珠伝 ～ Legacy of Lunatic Kingdom.</span> <span class='meta'>（AppID: 937580，$11.39，Positive review rate：99.34%）</span></div><br>
+<div class='game-item'><span class='rank'>4.</span> <span class='name'>Shipped</span> <span class='meta'>（AppID: 1037190，$5.20，Positive review rate：99.33%）</span></div><br>
+<div class='game-item'><span class='rank'>5.</span> <span class='name'>Pinkman</span> <span class='meta'>（AppID: 516480，$0.79，Positive review rate：99.19%）</span></div><br>
+<div class='game-item'><span class='rank'>6.</span> <span class='name'>BLUE REVOLVER</span> <span class='meta'>（AppID: 439490，$10.99，Positive review rate：99.15%）</span></div><br>
+<div class='game-item'><span class='rank'>7.</span> <span class='name'>Ding Dong XL</span> <span class='meta'>（AppID: 862570，$0.79，Positive review rate：99.12%）</span></div><br>
+<div class='game-item'><span class='rank'>8.</span> <span class='name'>Little Big Adventure 2</span> <span class='meta'>（AppID: 398000，$2.79，Positive review rate：98.76%）</span></div><br>
+<div class='game-item'><span class='rank'>9.</span> <span class='name'>東方天空璋 ～ Hidden Star in Four Seasons.</span> <span class='meta'>（AppID: 745880，$11.39，Positive review rate：98.73%）</span></div><br>
+<div class='game-item'><span class='rank'>10.</span> <span class='name'>BYTEPATH</span> <span class='meta'>（AppID: 760330，$1.69，Positive review rate：98.69%）</span></div><br>
+</div><br>
+<br>
+For Action game enthusiasts, we recommend 10 titles labeled as "Action" with at least 100 total ratings (to exclude niche games). The top recommendation is *Champions of Breakfast* (appid: 454380), priced at $2.09 and released on 2016-06-23, with an impressive positive rating rate of 100.0%. Other standout choices include *Lucah: Born of a Dream* and *東方紺珠伝 ～ Legacy of Lunatic Kingdom.*, both of which also maintain high positive rates above 90%. On average, these 10 Action games boast a positive rate of approximately 99.2%, ensuring a high-quality and engaging action gaming experience for users.</p>
+    </div>
+
+    <h2>data details</h2>
+    <table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: center;">
+      <th>appid</th>
+      <th>name</th>
+      <th>price</th>
+      <th>release_date</th>
+      <th>genres</th>
+      <th>positive_ratings</th>
+      <th>negative_ratings</th>
+      <th>positive_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>454380</td>
+      <td>Champions of Breakfast</td>
+      <td>2.09</td>
+      <td>2016-06-23</td>
+      <td>Action;Indie</td>
+      <td>112</td>
+      <td>0</td>
+      <td>100.00</td>
+    </tr>
+    <tr>
+      <td>896460</td>
+      <td>Lucah: Born of a Dream</td>
+      <td>15.49</td>
+      <td>2018-08-21</td>
+      <td>Action;Indie;RPG</td>
+      <td>159</td>
+      <td>1</td>
+      <td>99.38</td>
+    </tr>
+    <tr>
+      <td>937580</td>
+      <td>東方紺珠伝 ～ Legacy of Lunatic Kingdom.</td>
+      <td>11.39</td>
+      <td>2019-04-01</td>
+      <td>Action;Indie</td>
+      <td>151</td>
+      <td>1</td>
+      <td>99.34</td>
+    </tr>
+    <tr>
+      <td>1037190</td>
+      <td>Shipped</td>
+      <td>5.20</td>
+      <td>2019-03-28</td>
+      <td>Action;Casual;Indie;Sports</td>
+      <td>296</td>
+      <td>2</td>
+      <td>99.33</td>
+    </tr>
+    <tr>
+      <td>516480</td>
+      <td>Pinkman</td>
+      <td>0.79</td>
+      <td>2017-01-16</td>
+      <td>Action;Adventure;Casual;Indie</td>
+      <td>245</td>
+      <td>2</td>
+      <td>99.19</td>
+    </tr>
+    <tr>
+      <td>439490</td>
+      <td>BLUE REVOLVER</td>
+      <td>10.99</td>
+      <td>2016-10-11</td>
+      <td>Action;Indie</td>
+      <td>233</td>
+      <td>2</td>
+      <td>99.15</td>
+    </tr>
+    <tr>
+      <td>862570</td>
+      <td>Ding Dong XL</td>
+      <td>0.79</td>
+      <td>2018-06-15</td>
+      <td>Action;Casual;Indie</td>
+      <td>226</td>
+      <td>2</td>
+      <td>99.12</td>
+    </tr>
+    <tr>
+      <td>398000</td>
+      <td>Little Big Adventure 2</td>
+      <td>2.79</td>
+      <td>2015-10-20</td>
+      <td>Action;Adventure;RPG</td>
+      <td>238</td>
+      <td>3</td>
+      <td>98.76</td>
+    </tr>
+    <tr>
+      <td>745880</td>
+      <td>東方天空璋 ～ Hidden Star in Four Seasons.</td>
+      <td>11.39</td>
+      <td>2017-11-17</td>
+      <td>Action;Indie</td>
+      <td>4114</td>
+      <td>53</td>
+      <td>98.73</td>
+    </tr>
+    <tr>
+      <td>760330</td>
+      <td>BYTEPATH</td>
+      <td>1.69</td>
+      <td>2018-02-23</td>
+      <td>Action;Casual;Indie;RPG</td>
+      <td>151</td>
+      <td>2</td>
+      <td>98.69</td>
+    </tr>
+  </tbody>
+</table>
+
+    <div class="footer">
+      This report is automatically generated by Python.
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Steam Data Analysis Report - Recommend cost-effective games for Windows ranging from $0 to $19.99</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft Yahei", sans-serif;
+      background: #f5f7fb;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 35, 95, 0.12);
+      border-radius: 16px;
+      padding: 32px 40px 40px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 26px;
+      color: #1f2d3d;
+    }
+    .tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      background: #edf2ff;
+      color: #4458d4;
+      margin-right: 6px;
+    }
+    .meta {
+      margin-bottom: 16px;
+      color: #6b7280;
+
+      font-size: 13px;
+    }
+    .narrative {
+      background: #f9fafb;
+      border-left: 4px solid #4f46e5;
+      padding: 16px 18px;
+      border-radius: 8px;
+      line-height: 1.6;
+      color: #374151;
+      margin: 16px 0 28px;
+      font-size: 14px;
+    }
+    h2 {
+      font-size: 20px;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      color: #111827;
+    }
+    table.result-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      background: #ffffff;
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    table.result-table thead {
+      background: #f3f4ff;
+    }
+    table.result-table th, table.result-table td {
+      padding: 8px 10px;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    table.result-table th {
+      font-weight: 600;
+      color: #374151;
+    }
+    table.result-table tr:nth-child(even) td {
+      background: #fafafa;
+    }
+    .game-list {
+      margin-bottom: 16px;
+    }
+    .game-item {
+      font-size: 14px;
+      margin: 2px 0;
+    }
+    .game-item .rank {
+      font-weight: 600;
+      color: #4f46e5;
+      margin-right: 4px;
+    }
+    .game-item .name {
+      font-weight: 500;
+      color: #111827;
+    }
+    .game-item .meta {
+      color: #6b7280;
+    }
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: #9ca3af;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="meta">
+      <span class="tag">module：player_recommend</span>
+      <span class="tag">scene：cost_effective</span>
+      <span>Template Description：Recommend cost-effective games for Windows ranging from $0 to $19.99</span>
+    </div>
+    <h1>Steam Data Analysis Report - Recommend cost-effective games for Windows ranging from $0 to $19.99</h1>
+
+    <div class="narrative">
+      <p><div class='game-list'><br>
+<div class='game-item'><span class='rank'>1.</span> <span class='name'>The Abbey of Crime Extensum</span> <span class='meta'>（AppID: 474030，$0.00，Positive review rate：86.90%）</span></div><br>
+<div class='game-item'><span class='rank'>2.</span> <span class='name'>The Banner Saga: Factions</span> <span class='meta'>（AppID: 219340，$0.00，Positive review rate：73.80%）</span></div><br>
+<div class='game-item'><span class='rank'>3.</span> <span class='name'>The Secret of Tremendous Corporation</span> <span class='meta'>（AppID: 380140，$0.00，Positive review rate：81.34%）</span></div><br>
+<div class='game-item'><span class='rank'>4.</span> <span class='name'>PRICE</span> <span class='meta'>（AppID: 465520，$0.00，Positive review rate：94.74%）</span></div><br>
+<div class='game-item'><span class='rank'>5.</span> <span class='name'>Shroud of the Avatar: Forsaken Virtues</span> <span class='meta'>（AppID: 326160，$0.00，Positive review rate：51.15%）</span></div><br>
+<div class='game-item'><span class='rank'>6.</span> <span class='name'>懒人修仙传</span> <span class='meta'>（AppID: 892420，$2.89，Positive review rate：71.13%）</span></div><br>
+<div class='game-item'><span class='rank'>7.</span> <span class='name'>Screeps</span> <span class='meta'>（AppID: 464350，$10.99，Positive review rate：88.36%）</span></div><br>
+<div class='game-item'><span class='rank'>8.</span> <span class='name'>The Price of Freedom</span> <span class='meta'>（AppID: 561080，$0.00，Positive review rate：93.80%）</span></div><br>
+</div><br>
+<br>
+For budget-conscious Windows users, we’ve curated 8 games ($0-$19.99) with at least 60 minutes of average playtime. The game with the longest playtime is *The Abbey of Crime Extensum* (appid: 474030), offering 190625 minutes (about 3177 hours) of gameplay and a positive rating rate of 86.9%. Across all 8 titles, the average playtime reaches roughly 77209.625 hours, making them ideal for maximizing entertainment value without overspending.</p>
+    </div>
+
+    <h2>data details</h2>
+    <table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: center;">
+      <th>appid</th>
+      <th>name</th>
+      <th>price</th>
+      <th>platforms</th>
+      <th>average_playtime</th>
+      <th>positive_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>474030</td>
+      <td>The Abbey of Crime Extensum</td>
+      <td>0.00</td>
+      <td>windows;mac;linux</td>
+      <td>190625</td>
+      <td>86.90</td>
+    </tr>
+    <tr>
+      <td>219340</td>
+      <td>The Banner Saga: Factions</td>
+      <td>0.00</td>
+      <td>windows;mac</td>
+      <td>95245</td>
+      <td>73.80</td>
+    </tr>
+    <tr>
+      <td>380140</td>
+      <td>The Secret of Tremendous Corporation</td>
+      <td>0.00</td>
+      <td>windows;linux</td>
+      <td>95242</td>
+      <td>81.34</td>
+    </tr>
+    <tr>
+      <td>465520</td>
+      <td>PRICE</td>
+      <td>0.00</td>
+      <td>windows</td>
+      <td>63481</td>
+      <td>94.74</td>
+    </tr>
+    <tr>
+      <td>326160</td>
+      <td>Shroud of the Avatar: Forsaken Virtues</td>
+      <td>0.00</td>
+      <td>windows;mac;linux</td>
+      <td>54618</td>
+      <td>51.15</td>
+    </tr>
+    <tr>
+      <td>892420</td>
+      <td>懒人修仙传</td>
+      <td>2.89</td>
+      <td>windows</td>
+      <td>43632</td>
+      <td>71.13</td>
+    </tr>
+    <tr>
+      <td>464350</td>
+      <td>Screeps</td>
+      <td>10.99</td>
+      <td>windows;mac;linux</td>
+      <td>38805</td>
+      <td>88.36</td>
+    </tr>
+    <tr>
+      <td>561080</td>
+      <td>The Price of Freedom</td>
+      <td>0.00</td>
+      <td>windows</td>
+      <td>36029</td>
+      <td>93.80</td>
+    </tr>
+  </tbody>
+</table>
+
+    <div class="footer">
+      This report is automatically generated by Python.
+    </div>
+  </div>
+</body>
+</html>
